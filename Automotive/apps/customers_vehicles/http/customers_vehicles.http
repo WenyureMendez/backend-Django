@@ -1,0 +1,38 @@
+@baseUrl = http://127.0.0.1:8000
+
+### Obtener todos los clientes y vehículos
+GET {{baseUrl}}/api/customers_vehicles/
+
+### Obtener cliente/vehículo por ID
+GET {{baseUrl}}/api/customers_vehicles/1/
+
+### Crear un nuevo cliente/vehículo
+POST {{baseUrl}}/api/customers_vehicles/
+Content-Type: application/json
+
+{
+  "customer_name": "Laura Martínez",
+  "customer_phone": "3216549870",
+  "customer_email": "laura@example.com",
+  "vehicle_plate": "XYZ789",
+  "vehicle_brand": "Mazda",
+  "vehicle_model": "CX-5",
+  "vehicle_year": 2022
+}
+
+### Actualizar cliente/vehículo
+PUT {{baseUrl}}/api/customers_vehicles/1/
+Content-Type: application/json
+
+{
+  "customer_name": "Laura Martínez",
+  "customer_phone": "3102223344",
+  "customer_email": "lauram@example.com",
+  "vehicle_plate": "XYZ789",
+  "vehicle_brand": "Mazda",
+  "vehicle_model": "CX-5 Grand Touring",
+  "vehicle_year": 2023
+}
+
+### Eliminar cliente/vehículo
+DELETE {{baseUrl}}/api/customers_vehicles/1/

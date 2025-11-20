@@ -1,0 +1,32 @@
+@baseUrl = http://127.0.0.1:8000
+
+### Obtener todos los mecánicos o servicios
+GET {{baseUrl}}/api/mechanics_services/
+
+### Obtener un mecánico/servicio por ID
+GET {{baseUrl}}/api/mechanics_services/1/
+
+### Crear un nuevo mecánico/servicio
+POST {{baseUrl}}/api/mechanics_services/
+Content-Type: application/json
+
+{
+  "mechanic_name": "Carlos Gómez",
+  "specialty": "Transmisión",
+  "service_name": "Cambio de aceite",
+  "service_price": 150000
+}
+
+### Actualizar mecánico/servicio
+PUT {{baseUrl}}/api/mechanics_services/1/
+Content-Type: application/json
+
+{
+  "mechanic_name": "Carlos Gómez",
+  "specialty": "Motor",
+  "service_name": "Mantenimiento general",
+  "service_price": 200000
+}
+
+### Eliminar mecánico/servicio
+DELETE {{baseUrl}}/api/mechanics_services/1/

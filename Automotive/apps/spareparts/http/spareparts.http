@@ -1,0 +1,32 @@
+@baseUrl = http://127.0.0.1:8000
+
+### Obtener todos los repuestos
+GET {{baseUrl}}/api/spareparts/
+
+### Obtener un repuesto por ID
+GET {{baseUrl}}/api/spareparts/1/
+
+### Crear un nuevo repuesto
+POST {{baseUrl}}/api/spareparts/
+Content-Type: application/json
+
+{
+  "name": "Filtro de aire",
+  "brand": "Bosch",
+  "price": 60000,
+  "stock": 20
+}
+
+### Actualizar repuesto
+PUT {{baseUrl}}/api/spareparts/1/
+Content-Type: application/json
+
+{
+  "name": "Filtro de aceite",
+  "brand": "ACDelco",
+  "price": 70000,
+  "stock": 15
+}
+
+### Eliminar repuesto
+DELETE {{baseUrl}}/api/spareparts/1/

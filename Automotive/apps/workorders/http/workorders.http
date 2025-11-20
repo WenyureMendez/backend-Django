@@ -1,0 +1,32 @@
+@baseUrl = http://127.0.0.1:8000
+
+### Obtener todas las órdenes de trabajo
+GET {{baseUrl}}/api/workorders/
+
+### Obtener una orden por ID
+GET {{baseUrl}}/api/workorders/1/
+
+### Crear una nueva orden de trabajo
+POST {{baseUrl}}/api/workorders/
+Content-Type: application/json
+
+{
+  "date": "2025-11-05",
+  "description": "Cambio de pastillas de freno",
+  "vehicle": 1,
+  "status": "Pendiente"
+}
+
+### Actualizar una orden de trabajo
+PUT {{baseUrl}}/api/workorders/1/
+Content-Type: application/json
+
+{
+  "date": "2025-11-06",
+  "description": "Cambio de pastillas y discos de freno",
+  "vehicle": 1,
+  "status": "Completado"
+}
+
+### Eliminar una orden de trabajo
+DELETE {{baseUrl}}/api/workorders/1/

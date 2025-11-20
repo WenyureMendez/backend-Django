@@ -1,0 +1,32 @@
+@baseUrl = http://127.0.0.1:8000
+
+### Obtener todas las citas o seguros
+GET {{baseUrl}}/api/appointments_insurances/
+
+### Obtener cita/seguro por ID
+GET {{baseUrl}}/api/appointments_insurances/1/
+
+### Crear una nueva cita o seguro
+POST {{baseUrl}}/api/appointments_insurances/
+Content-Type: application/json
+
+{
+  "type": "Cita",
+  "description": "Cita para revisión general",
+  "date": "2025-11-06",
+  "vehicle": 1
+}
+
+### Actualizar cita/seguro
+PUT {{baseUrl}}/api/appointments_insurances/1/
+Content-Type: application/json
+
+{
+  "type": "Seguro",
+  "description": "Seguro todo riesgo actualizado",
+  "date": "2025-11-07",
+  "vehicle": 1
+}
+
+### Eliminar cita/seguro
+DELETE {{baseUrl}}/api/appointments_insurances/1/

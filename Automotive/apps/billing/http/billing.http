@@ -1,0 +1,32 @@
+@baseUrl = http://127.0.0.1:8000
+
+### Obtener todas las facturas
+GET {{baseUrl}}/api/billing/
+
+### Obtener una factura por ID
+GET {{baseUrl}}/api/billing/1/
+
+### Crear una nueva factura
+POST {{baseUrl}}/api/billing/
+Content-Type: application/json
+
+{
+  "invoice_number": "FAC-001",
+  "date": "2025-11-05",
+  "total": 450000,
+  "workorder": 1
+}
+
+### Actualizar una factura
+PUT {{baseUrl}}/api/billing/1/
+Content-Type: application/json
+
+{
+  "invoice_number": "FAC-001",
+  "date": "2025-11-05",
+  "total": 480000,
+  "workorder": 1
+}
+
+### Eliminar una factura
+DELETE {{baseUrl}}/api/billing/1/
